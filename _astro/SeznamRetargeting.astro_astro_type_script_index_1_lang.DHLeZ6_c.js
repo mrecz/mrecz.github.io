@@ -1,0 +1,1 @@
+import{t as e}from"./cookieconsent.CBdHsjxv.js";function t(){let t=+!!e(`marketing`);window.sznIVA?.IS&&window.sznIVA.IS.updateIdentities({eid:null}),window.rc?.retargetingHit&&window.rc.retargetingHit({rtgId:1665989,consent:t})}setTimeout(t,100),window.addEventListener(`cc:onConsent`,()=>{t()}),window.addEventListener(`cc:onChange`,()=>{t()});
